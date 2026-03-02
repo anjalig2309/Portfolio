@@ -1,0 +1,108 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+header{
+  background:#020617;
+  padding:15px 50px;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{
+  margin-left:25px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+.hero{
+  height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:10px 25px;
+  background:#38bdf8;
+  color:black;
+  border-radius:6px;
+}
+
+section{
+  padding:60px 80px;
+}
+
+.skills-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.skill{
+  background:#1e293b;
+  padding:12px 20px;
+  border-radius:8px;
+}
+
+.projects-container{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.project{
+  background:#1e293b;
+  padding:20px;
+  border-radius:10px;
+  width:250px;
+}
+
+form input, form textarea{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border:none;
+  border-radius:5px;
+}
+
+form button{
+  background:#38bdf8;
+  padding:10px 20px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+}
